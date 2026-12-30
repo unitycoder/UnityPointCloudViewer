@@ -5,6 +5,8 @@ v3.04
 - Changed: URP is now default rendering path (birp and hdrp still works too, but using URP custom pass fixes the transparent sorting issues)
 - Changed: Removed Non-native array support from V3 viewer (it was there for 2019.x and earlier versions)
 - Added: Classification stats reader (new feature in external PointCloudConverter, allows searching tiles that contains specific classification points)
+- Added: V3 Viewer, Screen Space LOD (better than distance based LOD)
+- Improved: V3 Viewer, less memory usage when using NativeArrays (no more extra array copies, and no more extra padding for NativeArrays)
 - Fixed: All sample scripts now work with both input systems (old, new, both)
 - Fixed: Runtime laz converter sample arguments (-exportformat is required in external PointCloudConverter)
 
@@ -14,6 +16,7 @@ Latest updates/issues:
 - https://github.com/unitycoder/UnityPointCloudViewer/issues
 
 *-----------------------------------------------------------------------*
+
 
 *** PointCloud Viewer & Tools for Unity ***
 
@@ -33,6 +36,7 @@ Latest updates/issues:
 
 *-----------------------------------------------------------------------*
 
+
 *** PointCloud Viewer & Tools for Unity ***
 
 v3.02
@@ -42,8 +46,6 @@ v3.02
 - Improved: RuntimeLoader: Slightly faster loading (RuntimeViewerDX11 scene)
 - Fixed: HDRP Reference issue https://github.com/unitycoder/UnityPointCloudViewer/issues/151
 
-- Bonus: You get 50% discount on this external tool https://las2gltf.kelobyte.fi/ (Converts PLY/LAS/LAZ files into GLB/GLTF format, so you can view GLTF points clouds without point cloud plugin in Unity!)
-
 Latest updates/issues:
 - https://github.com/unitycoder/UnityPointCloudViewer/issues
 
@@ -52,14 +54,9 @@ Latest updates/issues:
 v3.01
 
 - Note: Upgraded project to Unity 2022.3.26f1
-
 - Feature: V3 Viewer, Add packed format type "5". Has XYZ+RGB+Intensity+Classification values in single file (and add shaders for these)
-
 - Added: Sample scene for V3 override with additional features (like toggle color mode: RGB/Intensity/Classification/Gradient) *but no sample file, you need to create your own with https://github.com/unitycoder/PointCloudConverter
-
 - Fixed: Point picking for packed data
-
-- Bonus: You get 50% discount on this external tool https://las2gltf.kelobyte.fi/ (Converts PLY/LAS/LAZ files into GLB/GLTF format, so you can view GLTF points clouds without point cloud plugin in Unity!)
 
 Latest updates/issues:
 - https://github.com/unitycoder/UnityPointCloudViewer/issues
